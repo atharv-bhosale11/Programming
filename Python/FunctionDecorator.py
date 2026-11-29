@@ -23,4 +23,6 @@ def display():
 
     print("Program Executed Successfully.")
 
+display()
+
 
