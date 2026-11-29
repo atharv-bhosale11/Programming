@@ -7,7 +7,7 @@ def calculate_time(func):
         start = time.time()
 
         func()
-
+ 
         end = time.time()
 
         print("Execution Time:", end - start, "seconds")
