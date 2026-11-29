@@ -5,7 +5,7 @@ def fibonacci(n):
 
     for i in range(n):
         yield a
-
+ 
         a, b = b, a + b
 
 terms = 10
@@ -13,4 +13,4 @@ terms = 10
 result = fibonacci(terms)
 
 for num in result:
-    print(end=" ")
+    print(num, end=" ")
