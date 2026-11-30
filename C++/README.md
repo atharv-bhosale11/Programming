@@ -54,5 +54,3 @@ output.exe
 
 **Atharv Tushar Bhosale**
 
-GitHub: [atharv-bhosale11](https://github.com/atharv-bhosale11)
-
