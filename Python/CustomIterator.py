@@ -17,7 +17,7 @@ class NumberIterator:
         else:
             raise StopIteration
           
-numbers = NumberIterator()
+numbers = NumberIterator(5)
 
 for num in numbers:
     print(num)
