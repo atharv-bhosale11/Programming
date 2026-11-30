@@ -12,7 +12,7 @@ This section contains C++ programming exercises focused on logic building, progr
 - **Object-Oriented Programming:** Classes, Objects, Constructors, Inheritance, Polymorphism and Encapsulation.
 - **Functional Programming:** Lambda Expressions and Function Objects.
 - **STL:** Vectors, Lists, Stacks, Queues, Maps, Sets and Algorithms.
-
+- **Problem Solving:** Logical and concept-based programming exercises.
 
 
 ## 🛠️ Technologies Used
