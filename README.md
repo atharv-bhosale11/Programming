@@ -41,7 +41,3 @@ This repository contains concept-wise programming exercises and implementations 
 
 **Atharv Tushar Bhosale**
 
-
----
-
-*Consistency in coding, clarity in logic, and continuous improvement.*
