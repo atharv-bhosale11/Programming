@@ -6,7 +6,7 @@ def counter():
 
         nonlocal count
 
-        count += 1
+        count += 1 
 
         return count
     
