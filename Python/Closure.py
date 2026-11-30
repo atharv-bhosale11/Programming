@@ -8,6 +8,8 @@ def counter():
 
         count += 1
 
+        return count
+    
     return increment
 
 
