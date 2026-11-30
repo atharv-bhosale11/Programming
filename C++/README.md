@@ -11,6 +11,8 @@ This section contains C++ programming exercises focused on logic building, progr
 - **Pointers:** Pointers and References.
 - **Object-Oriented Programming:** Classes, Objects, Constructors, Inheritance, Polymorphism and Encapsulation.
 - **Functional Programming:** Lambda Expressions and Function Objects.
+- **STL:** Vectors, Lists, Stacks, Queues, Maps, Sets and Algorithms.
+
 
 
 ## 🛠️ Technologies Used
