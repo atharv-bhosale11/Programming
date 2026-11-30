@@ -9,7 +9,7 @@ class NumberIterator:
 
     def __next__(self):
 
-        if self.current < self.limit:
+        if self.current <= self.limit:
             result = self.current
             self.current += 1
             return result
