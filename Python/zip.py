@@ -6,5 +6,5 @@ marks = [85, 90, 78, 95]
 
 students = list(zip(names, roll_numbers, marks))
 
-for students in student:
-    print(student)
+for student in students:
+    print(students)
