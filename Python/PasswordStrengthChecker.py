@@ -31,6 +31,6 @@ def check_password(password):
 
 password = input("Enter the Password: ")
 
-result = check_password()
+result = check_password(password)
 
 print("Password Strength:", result)
