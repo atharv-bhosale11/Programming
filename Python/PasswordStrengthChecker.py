@@ -1,5 +1,5 @@
 import re                        ##Regular Expression (RegEx) module
-
+ 
 def check_password(password):
 
     score = 0
