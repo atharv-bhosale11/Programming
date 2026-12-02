@@ -6,7 +6,7 @@ class FileManager:
 
     def __enter__(self):
 
-        self.file = open(self.filename)
+        self.file = open(self.filename, self.mode)
 
         print("File Opened Successfully.")
 
