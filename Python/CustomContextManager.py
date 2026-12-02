@@ -8,7 +8,7 @@ class FileManager:
 
         self.file = open(self.filename, self.mode)
 
-        print("File Opened Successfully.")
+        print("File Opened Successfully.") 
 
         return self.file
 
