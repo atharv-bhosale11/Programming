@@ -10,7 +10,7 @@ def task1():
 def task2():
     for i in range(1, 6):
         print("Task 2:", i, "| Process ID:", os.getpid())
-
+ 
 
 def task3():
     for i in range(1, 6):
