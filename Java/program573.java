@@ -5,7 +5,7 @@ class InvalidAgeException extends Exception
         super(message);
     }
 }
-
+ 
 class Registration
 {
     public void checkAge(int age) throws InvalidAgeException
