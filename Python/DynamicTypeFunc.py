@@ -5,6 +5,8 @@ def display(self):
 
     print("Age:", self.age)
 
+# Creating Class Dynamically
+
 Student = type(
     "Student",
      (),
