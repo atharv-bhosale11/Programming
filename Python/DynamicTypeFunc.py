@@ -7,6 +7,7 @@ def display(self):
 
 Student = type(
     "Student",
+     (),
     {
         "name": "Aman",
         "age": 27,
