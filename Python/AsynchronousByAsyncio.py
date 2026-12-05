@@ -6,7 +6,7 @@ async def task1():
 
     await asyncio.sleep(2)
 
-    print("Task 1 Completed")
+    print("Task 1 Completed...!!!")
 
 
 async def task2():
@@ -15,7 +15,7 @@ async def task2():
 
     await asyncio.sleep(3)
 
-    print("Task 2 Completed")
+    print("Task 2 Completed...!!!")
 
 
 async def task3():
@@ -24,7 +24,7 @@ async def task3():
 
     await asyncio.sleep(1)
 
-    print("Task 3 Completed")
+    print("Task 3 Completed...!!!")
 
 
 async def main():
