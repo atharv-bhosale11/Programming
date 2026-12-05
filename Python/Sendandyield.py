@@ -21,4 +21,6 @@ generator.send(10)
 generator.send(15)
 generator.send(20)
 
+generator.close()
+
 print("Generator Completed.")
