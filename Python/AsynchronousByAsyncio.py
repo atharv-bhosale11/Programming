@@ -38,4 +38,4 @@ async def main():
     print("All Tasks Completed")
 
 
-asyncio.run()
+asyncio.run(main())
