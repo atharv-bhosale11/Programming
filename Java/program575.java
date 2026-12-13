@@ -80,3 +80,70 @@ class Database
             System.out.println("Student not found!");
         }
     }
+ // Update Student
+    public void update(int id, double marks)
+    {
+        Student student = students.get(id);
+
+        if(student != null)
+        {
+            student.marks = marks;
+
+            saveDatabase();
+
+            System.out.println("Record updated successfully!");
+        }
+        else
+        {
+            System.out.println("Student not found!");
+        }
+    }
+
+    // Delete Student
+    public void delete(int id)
+    {
+        if(students.remove(id) != null)
+        {
+            saveDatabase();
+
+            System.out.println("Record deleted successfully!");
+        }
+        else
+        {
+            System.out.println("Student not found!");
+        }
+    }
+
+    // Search Students by Marks
+    public void filter(double marks)
+    {
+        boolean found = false;
+
+        for(Student student : students.values())
+        {
+            if(student.marks > marks)
+            {
+                System.out.println(student);
+                found = true;
+            }
+        }
+
+        if(!found)
+        {
+            System.out.println("No matching records!");
+        }
+    }
+
+    // Save Database
+    private void saveDatabase()
+    {
+        try(ObjectOutputStream output =
+            new ObjectOutputStream(new FileOutputStream(FILE_NAME)))
+        {
+            output.writeObject(students);
+        }
+        catch(IOException e)
+        {
+            System.out.println("Database saving failed: " + e.getMessage());
+        }
+    }
