@@ -24,3 +24,59 @@ class Student implements Serializable
     }
 }
 
+class Database
+{
+    private HashMap<Integer, Student> students = new HashMap<>();
+
+    private final String FILE_NAME = "database.dat";
+
+    Database()
+    {
+        loadDatabase();
+    }
+
+    // Insert Student
+    public void insert(Student student)
+    {
+        if(students.containsKey(student.id))
+        {
+            System.out.println("Error: Student ID already exists!");
+            return;
+        }
+
+        students.put(student.id, student);
+
+        saveDatabase();
+
+        System.out.println("Record inserted successfully!");
+    }
+
+    // Display All Students
+    public void display()
+    {
+        if(students.isEmpty())
+        {
+            System.out.println("Database is empty!");
+            return;
+        }
+
+        for(Student student : students.values())
+        {
+            System.out.println(student);
+        }
+    }
+
+    // Search Student
+    public void search(int id)
+    {
+        Student student = students.get(id);
+
+        if(student != null)
+        {
+            System.out.println(student);
+        }
+        else
+        {
+            System.out.println("Student not found!");
+        }
+    }
