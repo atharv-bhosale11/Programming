@@ -59,4 +59,32 @@ class CPUScheduler
     }
 }
 
+public class ProcessScheduler
+{
+    public static void main(String[] args)
+    {
+        Scanner sc = new Scanner(System.in);
+
+        CPUScheduler scheduler = new CPUScheduler();
+
+        System.out.print("Enter number of processes: ");
+
+        int n = sc.nextInt();
+
+        for(int i = 1; i <= n; i++)
+        {
+            System.out.print("Enter Burst Time for P" + i + ": ");
+            int burst = sc.nextInt();
+
+            System.out.print("Enter Priority for P" + i + ": ");
+            int priority = sc.nextInt();
+
+            scheduler.addProcess(new Process(i, burst, priority));
+        }
+
+        scheduler.executeProcesses();
+
+        sc.close();
+    }
+}
 
