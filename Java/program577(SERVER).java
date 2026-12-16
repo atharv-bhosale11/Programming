@@ -10,7 +10,7 @@ public class FileServer
         try(ServerSocket server = new ServerSocket(port))
         {
             System.out.println("File Server Started...");
-            System.out.println("Waiting for clients...");
+            System.out.println("Waiting for clients..."); 
 
             while(true)
             {
