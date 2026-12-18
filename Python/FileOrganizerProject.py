@@ -24,3 +24,13 @@ class FileOrganizer:
             "Archives": [".zip", ".rar", ".7z"]
 
         }
+
+    def get_category(self, extension):
+
+        for category, extensions in self.file_types.items():
+
+            if extension.lower() in extensions:
+
+                return category
+
+        return "Others"
