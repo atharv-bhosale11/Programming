@@ -34,3 +34,15 @@ class FileOrganizer:
                 return category
 
         return "Others"
+
+     def organize(self):
+
+        if not self.directory.is_dir():
+
+            print("Invalid directory!")
+
+            return
+
+        file_count = defaultdict(int)
+
+        for file in self.directory.iterdir():
