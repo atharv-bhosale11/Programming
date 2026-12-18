@@ -46,3 +46,13 @@ class FileOrganizer:
         file_count = defaultdict(int)
 
         for file in self.directory.iterdir():
+
+            if file.is_file():
+
+                category = self.get_category(file.suffix)
+
+                destination = self.directory / category
+
+                destination.mkdir(exist_ok=True)
+
+                target = destination / file.name
