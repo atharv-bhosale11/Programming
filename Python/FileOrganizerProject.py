@@ -83,3 +83,11 @@ class FileOrganizer:
             print(f"{category}: {count} files")
 
         print("\nOrganization Completed!")
+
+if __name__ == "__main__":
+
+    folder = input()
+
+    organizer = FileOrganizer(folder)
+
+    organizer.organize()
