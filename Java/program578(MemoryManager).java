@@ -39,3 +39,19 @@ class MemoryManager
             memory.add(new MemoryBlock(id++, size));
         }
     }
+
+    // First Fit Allocation
+    public void allocate(String process, int requiredMemory)
+    {
+        for(MemoryBlock block : memory)
+        {
+            if(!block.allocated && block.size >= requiredMemory)
+            {
+                block.allocated = true;
+                block.processName = process;
+
+                System.out.println(
+                    process + " allocated " +
+                    requiredMemory + " KB in Block " +
+                    block.blockId
+                );
