@@ -23,3 +23,19 @@ class MemoryBlock
                " | Process: " + (processName == null ? "None" : processName);
     }
 }
+
+class MemoryManager
+{
+    private ArrayList<MemoryBlock> memory = new ArrayList<>();
+
+    MemoryManager(int totalMemory, int blockSize)
+    {
+        int id = 1;
+
+        for(int i = 0; i < totalMemory; i += blockSize)
+        {
+            int size = Math.min(blockSize, totalMemory - i);
+
+            memory.add(new MemoryBlock(id++, size));
+        }
+    }
