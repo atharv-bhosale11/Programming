@@ -60,3 +60,8 @@ class MemoryManager
         }
         System.out.println("Memory allocation failed for " + process);
     }
+
+    public void release(String process)
+    {
+        
+    }
