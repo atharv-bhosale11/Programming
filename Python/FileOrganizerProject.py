@@ -63,3 +63,15 @@ class FileOrganizer:
                     print(f"Skipped duplicate: {file.name}")
 
                     continue
+
+                try:
+
+                    shutil.move(str(file), str(target))
+
+                    file_count[category] += 1
+
+                    print(f"Moved: {file.name} -> {category}")
+
+                except OSError as error:
+
+                    print(f"Error: {error}")
