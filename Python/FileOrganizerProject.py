@@ -75,3 +75,11 @@ class FileOrganizer:
                 except OSError as error:
 
                     print(f"Error: {error}")
+
+                print("\n========== SUMMARY ==========")
+
+        for category, count in file_count.items():
+
+            print(f"{category}: {count} files")
+
+        print("\nOrganization Completed!")
