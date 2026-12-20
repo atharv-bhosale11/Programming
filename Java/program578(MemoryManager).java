@@ -58,4 +58,5 @@ class MemoryManager
                 return;
             }
         }
+        System.out.println("Memory allocation failed for " + process);
     }
