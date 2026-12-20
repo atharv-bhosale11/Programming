@@ -56,3 +56,10 @@ class FileOrganizer:
                 destination.mkdir(exist_ok=True)
 
                 target = destination / file.name
+
+                # Avoid overwriting existing files
+                if target.exists():
+
+                    print(f"Skipped duplicate: {file.name}")
+
+                    continue
