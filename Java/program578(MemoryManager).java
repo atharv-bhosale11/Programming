@@ -80,3 +80,9 @@ class MemoryManager
         }
         System.out.println("Process not found!");
     }
+
+    // Display Memory
+    public void displayMemory()
+    {
+        
+    }
