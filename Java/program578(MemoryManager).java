@@ -63,5 +63,18 @@ class MemoryManager
 
     public void release(String process)
     {
-        
+         for(MemoryBlock block : memory)
+        {
+            if(block.allocated &&
+               block.processName.equals(process))
+            {
+                block.allocated = false;
+                block.processName = null;
+
+                System.out.println(
+                    "Memory released for " + process
+                );
+
+                return;
+            }
     }
