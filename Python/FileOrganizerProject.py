@@ -86,7 +86,7 @@ class FileOrganizer:
 
 if __name__ == "__main__":
 
-    folder = input()
+    folder = input("Enter folder path: ")
 
     organizer = FileOrganizer(folder)
 
