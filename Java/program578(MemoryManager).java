@@ -84,5 +84,10 @@ class MemoryManager
     // Display Memory
     public void displayMemory()
     {
-        
+        System.out.println("\n===== MEMORY STATUS =====");
+
+        for(MemoryBlock block : memory)
+        {
+            System.out.println(block);
+        }
     }
