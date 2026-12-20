@@ -55,3 +55,7 @@ class MemoryManager
                     requiredMemory + " KB in Block " +
                     block.blockId
                 );
+                return;
+            }
+        }
+    }
