@@ -7,7 +7,7 @@ class FileOrganizer:
 
     def __init__(self, directory):
 
-        self.directory = Path(directory)
+        self.directory = Path(directory) 
 
         self.file_types = {
 
