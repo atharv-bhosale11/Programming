@@ -14,4 +14,12 @@ class MemoryBlock
         this.allocated = false;
         this.processName = null;
     }
+
+    public String toString()
+    {
+        return "Block ID: " + blockId +
+               " | Size: " + size + " KB" +
+               " | Status: " + (allocated ? "Allocated" : "Free") +
+               " | Process: " + (processName == null ? "None" : processName);
+    }
 }
